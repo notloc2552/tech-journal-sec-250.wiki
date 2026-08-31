@@ -59,6 +59,7 @@ a routed LAN/WAN network, connecting my student LAN to the internet
 **Subnet Mask**
 - a subnet mask defines how many addresses belong to a network. for example: a /24 (255.255.255.0) means the network has 254 usable addresses. 
 [^2]
+
 **tracert**
 - tracert shows the path that a packet takes from your machine to a destination. it can be used to diagnose where a connection is failing. 
 [^3]
