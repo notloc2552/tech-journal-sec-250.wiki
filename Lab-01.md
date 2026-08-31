@@ -53,10 +53,11 @@ a routed LAN/WAN network, connecting my student LAN to the internet
 ## Unfamiliar Terms
 
 **MAC Address**
-
+- 
+[^1]
 **Subnet Mask**
 
 **tracert**
 
-
+[^1]:https://www.netgear.com/hub/network/what-is-mac-address/
 [← Back to Home](Home)
