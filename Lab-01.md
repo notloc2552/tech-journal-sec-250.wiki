@@ -55,9 +55,12 @@ a routed LAN/WAN network, connecting my student LAN to the internet
 **MAC Address**
 - A mac address is a devices fingerprint, none are exactly the same and they are unique to every device. It’s typically represented in (base 16) hexadecimal digits format, like 00:1A:2B:3C:4D:5E.
 [^1]
-**Subnet Mask**
 
+**Subnet Mask**
+- 
+[^2]
 **tracert**
 
 [^1]:https://www.netgear.com/hub/network/what-is-mac-address/
+[^2]:https://www.portnox.com/cybersecurity-101/networking/what-is-a-subnet-mask/
 [← Back to Home](Home)
