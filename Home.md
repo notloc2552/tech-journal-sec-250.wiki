@@ -2,8 +2,8 @@ Welcome to the tech-journal-sec-250 wiki!
 
 ## Week 1 (8/24-8/30)
 
-[[Lab 01]]
+filler
 
 ## Week 2 (8/31-9/6)
 
-[[Lab 02]]
+filler
